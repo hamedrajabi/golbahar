@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /manage
+Disallow: /cart
+Disallow: /products2
+Disallow: /comingsoon
+
+Sitemap: https://golbahar.net/sitemap.xml
