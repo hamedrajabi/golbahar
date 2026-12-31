@@ -1,5 +1,7 @@
 /node_modules
 /docs
+/public/video
+/public/images
 /public/hot
 /public/storage
 /storage/*.key
